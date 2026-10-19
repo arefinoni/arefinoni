@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://github.com/arefinani/github-languages-card">
     <img
-      src="https://github-languages-card.vercel.app/api/top-languages?username=arefinani&theme=hacker"
+      src="https://github-languages-card.vercel.app/api/top-languages?username=arefinoni&theme=hacker"
       width="760"
       alt="GitHub Languages Card"
     />
