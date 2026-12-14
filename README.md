@@ -1,26 +1,16 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hey+There!+👋+I'm+Arefin;" />
-</h1>
-<div align="right">
-<a name="top"></a>
-
-<img src="https://komarev.com/ghpvc/?username=arefinani&style=for-the-badge&color=6D28D9"/>
-
+<a href="https://its.arefinoni.workers.dev" target="_blank">
+  <img src="https://raw.githubusercontent.com/arefinoni/arefinoni/refs/heads/main/banner.jpeg" />
 </a>
 
 </div>
 <img width="100%" align="center" src="https://raw.githubusercontent.com/l1ackoder/l1ackoder/main/k.gif" />
 
-<!-- <h3 align="center"><img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=I+hack+to+secure+🛠️;" /></h3> -->
+
 ---
 
 <p align="center">
   <em style="color: #8A2BE2; font-size: 18px;">Cleaning mess, Securing Web, Making the world a better place 🛡️</em>
 </p>
-
-<div align="center">
-
-## <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="28"> GitHub Languages Card
 
 <p align="center">
   <a href="https://github.com/arefinani/github-languages-card">
